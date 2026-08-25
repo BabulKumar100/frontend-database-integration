@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Add User</h2>
+  <form id="userForm">
+  <!-- Name field ke liye autocomplete="name" -->
+  <input 
+    type="text" 
+    id="name" 
+    name="name" 
+    placeholder="Enter Full Name" 
+    autocomplete="name" 
+    required 
+  />
+
+  <!-- Email field ke liye autocomplete="email" -->
+  <input 
+    type="email" 
+    id="email" 
+    name="email" 
+    placeholder="Enter Email Address" 
+    autocomplete="email" 
+    required 
+  />
+
+  <button type="submit">Submit Data</button>
+</form>
+    <p id="responseMessage"></p>
+  </div>
+
+  <script src="src/script.js"></script>
+</body>
+</html>
